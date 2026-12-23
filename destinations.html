@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Destinations</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header>
+        <h1>Beautiful Places in Syria</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Explore Our Destinations</h2>
+
+        <div class="place">
+            <h3>Damascus</h3>
+
+            <div class="gallery">
+                <img src="images/Damascus5.jpg" alt="Damascus">
+                <img src="images/Damascus3.jpg" alt="Damascus">
+                <img src="images/damascus2.jpg" alt="Damascus">
+            </div>
+
+            <p>.The oldest capital city in the world</p>
+            <button onclick="toggleInfo('damascus-info' ,this)">اكتشف المزيد</button>
+
+            <div id="damascus-info" style="display: none;">
+                <p>
+                    دمشق، عاصمة سوريا، من أقدم المدن المأهولة في العالم.
+                    تشتهر بأسواقها القديمة وأزقتها التاريخية،
+                    وبمعالمها العريقة مثل الجامع الأموي.
+                    وتُعرف باسم مدينة الياسمين،
+                   .لما تتميز به من جمال وأصالة وتاريخ عريق
+                </p>
+            </div>
+        </div>
+
+        <div class="place">
+            <h3>Latakia</h3>
+
+            <div class="gallery">
+                <img src="images/photo_2026-12-11_19-31-18.jpg" alt="Latakia">
+                <img src="images/latakia1.jpg" alt="Latakia">
+                <img src="images/photo_2026-12-11_19-29-55.jpg" alt="Latakia">
+            </div>
+
+            <p>.A beautiful city on the Mediterranean coast</p>
+            <button onclick="toggleInfo('latakia-info' ,this)">اكتشف المزيد</button>
+
+            <div id="latakia-info" style="display: none;">
+                <p>
+                    اللاذقية مدينة ساحلية جميلة تقع على شاطئ البحر الأبيض المتوسط.
+                    تتميز بشواطئها الساحرة وطبيعتها الخضراء ومناخها المعتدل،
+                   .وتُعد من أبرز الوجهات السياحية في سوريا
+                </p>
+            </div>
+        </div>
+
+        <div class="place">
+            <h3>Aleppo</h3>
+
+            <div class="gallery">
+                <img src="images/aleppo.jpg" alt="Aleppo">
+                <img src="images/Aleppo5.jpg" alt="Aleppo">
+                <img src="images/aleppo3.jpg" alt="Aleppo">
+            </div>
+
+            <p>.A historic city famous for its ancient citadel</p>    
+            <button onclick="toggleInfo('aleppo-info' ,this)">اكتشف المزيد</button>
+
+            <div id="aleppo-info" style="display: none;">
+                <p>
+                    حلب من أعرق المدن السورية، وتشتهر بتاريخها التجاري والحضاري
+                    وأسواقها التراثية وقلعتها الشهيرة.
+                   .تجمع المدينة بين عراقة الماضي وأصالة التراث السوري
+                </p>
+            </div>
+        </div>
+
+    </main>
+   <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+* {
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+    overflow-x: hidden;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 40px;
+    text-align: center;
+    text-shadow: 2px 2px 4px gray;
+    transition: 0.3s;
+    letter-spacing: 2px;
+}
+
+h1:hover {
+    transform: scale(1.1);
+}
+
+nav {
+    background-color: darkblue;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px gray;
+    direction: ltr;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    color: orange;
+    transform: scale(1.2);
+    text-decoration: underline;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+main {
+    text-align: center;
+    padding: 50px;
+    animation: fadeIn 1.5s ease;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 35px;
+    text-align: center;
+    text-shadow: 1px 2px 3px gray;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.place h3 {
+    font-size: 24px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+p {
+    color: #555;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+    animation: fadeIn 1.5s ease 0.3s both;
+}
+
+button {
+    background: linear-gradient(45deg, darkblue, royalblue);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: block;
+    margin: 20px auto; 
+    border: 2px solid transparent;
+    cursor: pointer;
+    animation: fadeIn 1.5s ease 0.5s both;
+}
+
+button:hover {
+    box-shadow: 5px 4px 20px gray;
+    transform: translateY(-5px);
+    color: white;
+    background: linear-gradient(45deg, orange, darkorange);
+}
+
+img {
+    width: 500px;
+    height: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px gray;
+    border-radius: 20px;
+}
+
+.place {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 8px gray;
+    transition: 0.3s;
+
+}
+
+.place:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px gray;
+}
+
+.place img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .place {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+    main img {
+        width: 100%;
+        height: auto;
+    }
+   nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 5px;
+}
+
+nav a {
+    margin: 0;
+    padding: 8px 6px;
+    font-size: 12px;
+}
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-section {
+    background-color: white;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+    transition: 0.3s;
+}
+
+.about-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px gray;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+    transition: 0.3s;
+}
+
+.about-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px gray;
+    filter: brightness(1.1);
+}
+
+.about-span{
+    background-color: aqua;
+    font-weight: bolder;
+}
+
+#contactForm {
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+#contactForm fieldset {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+#contactForm legend {
+    color: #16806a;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0 10px;
+    text-align: right;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #b7c9c2;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    direction: rtl;
+}
+#contactForm textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#contactForm label {
+    display: block;
+    text-align: right;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.required-label span {
+    color: red;
+}
+
+#contactForm button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+#contactForm button[type="submit"] {
+    background: linear-gradient(135deg, #7b2cbf, #5a189a);
+    color: white;
+}
+
+#contactForm button[type="submit"]:hover {
+    background: linear-gradient(135deg, #5a189a, #3c096c);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(90, 24, 154, 0.3);
+}
+
+#contactForm .reset-button {
+    background: #777;
+    color: white;
+}
+
+#contactForm .reset-button:hover {
+    background: #dc3545;
+    color: white;
+    transform: translateY(-3px);
+}
+
+#contactForm button:active {
+    transform: scale(0.85);
+    filter: brightness(0.8);
+}
+
+.footer {
+    background-color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 10px;
+    box-shadow: 0 -2px 10px gray;
+}
+
+.footer h3 {
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    font-size: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 0;
+}
